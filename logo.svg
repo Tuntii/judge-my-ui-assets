@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">Judge My UI</title>
+  <rect width="512" height="512" rx="112" fill="#f3efe6"/>
+  <!-- the page being judged -->
+  <rect x="100" y="132" width="312" height="248" rx="22" fill="#fffdf8" stroke="#1d1b18" stroke-width="16"/>
+  <path d="M108 190h296" stroke="#1d1b18" stroke-width="12"/>
+  <path d="M146 236h44M146 268h60M146 300h36" stroke="#1d1b18" stroke-width="12" stroke-linecap="round" opacity=".28"/>
+  <!-- the numbered finding box the audit draws -->
+  <rect x="236" y="250" width="140" height="92" rx="6" fill="none" stroke="#d3261b" stroke-width="12"/>
+  <rect x="262" y="278" width="88" height="36" rx="8" fill="#1d1b18"/>
+  <rect x="230" y="208" width="46" height="42" rx="6" fill="#d3261b"/>
+  <path d="M248 219l7-4v26" fill="none" stroke="#fffdf8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
